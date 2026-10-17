@@ -29,8 +29,8 @@ object Data {
   //                                                    Experience
   //--------------------------------------------------------------------------------------------------------------------
 
-  val headOfDataEngineeringAppodeal = Job(
-    company = "Appodeal",
+  val headOfDataEngineeringBidmachine = Job(
+    company = "Bidmachine",
     title = "Head of Data Engineering",
     dates = Dates(YearMonth.of(2026, 1), None),
     description = div(""),
@@ -295,7 +295,7 @@ object Data {
   val resume = Resume(
     personalData = personal,
     experience = Seq(
-      headOfDataEngineeringAppodeal,
+      headOfDataEngineeringBidmachine,
       sabbatical2025,
       seniorEngineeringManagerVerve,
       engManagerVerve,
