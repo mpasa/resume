@@ -6,3 +6,5 @@ target
 .metals
 .bloop
 .bsp
+metals.sbt
+project/project/
