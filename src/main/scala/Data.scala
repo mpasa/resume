@@ -33,7 +33,11 @@ object Data {
     company = "Bidmachine",
     title = "Head of Data Engineering",
     dates = Dates(YearMonth.of(2026, 1), None),
-    description = div(""),
+    description = div(
+      p(
+        "Bidmachine is a mobile advertising platform that helps app publishers monetize their apps and advertisers reach new users."
+      )
+    ),
     extra = div("")
   )
 
