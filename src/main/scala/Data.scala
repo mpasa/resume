@@ -30,15 +30,23 @@ object Data {
   //--------------------------------------------------------------------------------------------------------------------
 
   val headOfDataEngineeringBidmachine = Job(
-    company = "Bidmachine",
+    company = "BidMachine",
     title = "Head of Data Engineering",
     dates = Dates(YearMonth.of(2026, 1), None),
     description = div(
       p(
-        "Bidmachine is a mobile advertising platform that helps app publishers monetize their apps and advertisers reach new users."
+        "I lead data engineering across BidMachine’s mobile ad exchange and user acquisition teams. My team grew to 16 engineers running our petabyte-scale data platform. I hire and mentor engineers and define data engineering standards across the organization."
+      ),
+      p(
+        "I oversee the architecture, reliability and cost of the batch and streaming pipelines that power reporting and machine learning."
       )
     ),
-    extra = div("")
+    extra = div(
+      p(
+        strong("Tech stack"), br,
+        "Scala, Python, SQL, Kafka, Apache Spark (PySpark and Scala), Delta Lake, Databricks, Dagster, ClickHouse, Apache Druid, PostgreSQL, Rill, AWS, Kubernetes, Prometheus and Grafana."
+      )
+    )
   )
 
   val sabbatical2025 = Sabbatical(
